@@ -1,0 +1,2 @@
+nuclei    svm grouped seed0: 83.50 +/- 2.68  (234.2s)
+cytoplasm svm grouped seed0: 91.78 +/- 0.75  (210.7s)

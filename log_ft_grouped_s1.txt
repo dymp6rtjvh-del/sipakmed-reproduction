@@ -1,0 +1,27 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+   epoch 1/4 train loss 0.7960
+   epoch 2/4 train loss 0.1709
+   epoch 3/4 train loss 0.0894
+   epoch 4/4 train loss 0.0761
+finetune_grouped_s1 fold 0: acc 95.56  (102s)
+   epoch 1/4 train loss 0.8129
+   epoch 2/4 train loss 0.1620
+   epoch 3/4 train loss 0.1010
+   epoch 4/4 train loss 0.0670
+finetune_grouped_s1 fold 1: acc 95.43  (106s)
+   epoch 1/4 train loss 0.8182
+   epoch 2/4 train loss 0.1766
+   epoch 3/4 train loss 0.0994
+   epoch 4/4 train loss 0.0659
+finetune_grouped_s1 fold 2: acc 96.79  (104s)
+   epoch 1/4 train loss 0.8276
+   epoch 2/4 train loss 0.1657
+   epoch 3/4 train loss 0.1111
+   epoch 4/4 train loss 0.0784
+finetune_grouped_s1 fold 3: acc 96.79  (103s)
+   epoch 1/4 train loss 0.8066
+   epoch 2/4 train loss 0.1877
+   epoch 3/4 train loss 0.1179
+   epoch 4/4 train loss 0.0715
+finetune_grouped_s1 fold 4: acc 94.68  (105s)
+{"mean": 0.9585053945581345, "sd": 0.009201497165655973, "seconds": 519}

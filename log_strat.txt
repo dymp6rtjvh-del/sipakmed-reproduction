@@ -1,0 +1,4 @@
+nuclei    svm stratified seed0: 84.66 +/- 0.70  (252.5s)
+nuclei    mlp stratified seed0: 84.49 +/- 1.13  (252.1s)
+cytoplasm svm stratified seed0: 93.53 +/- 0.43  (409.9s)
+cytoplasm mlp stratified seed0: 93.58 +/- 1.09  (362.1s)

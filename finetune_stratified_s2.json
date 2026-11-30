@@ -1,0 +1,41 @@
+{
+ "mode": "finetune",
+ "split": "stratified",
+ "seed": 2,
+ "folds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "fold_acc": [
+  0.971604938271605,
+  0.9543209876543209,
+  0.9703703703703703,
+  0.9629629629629629,
+  0.9728059332509271
+ ],
+ "mean": 0.9664130385020373,
+ "sd": 0.007771842074643914,
+ "args": {
+  "mode": "finetune",
+  "npz": "../data/cells_128.npz",
+  "split": "stratified",
+  "seed": 2,
+  "size": 80,
+  "epochs": 4,
+  "bs": 50,
+  "lr": 0.002,
+  "folds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "freeze_stem": 1,
+  "out": "../results_img"
+ },
+ "seconds": 520
+}

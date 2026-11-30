@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+features (4049, 512) in 85s
+   best {'svc__C': 5, 'svc__gamma': 0.0009765625}
+deepfeat_stratified_s0 fold 0: acc 92.35  (36s)
+   best {'svc__C': 5, 'svc__gamma': 'scale'}
+deepfeat_stratified_s0 fold 1: acc 93.83  (30s)
+   best {'svc__C': 5, 'svc__gamma': 'scale'}
+deepfeat_stratified_s0 fold 2: acc 94.81  (29s)
+   best {'svc__C': 5, 'svc__gamma': 'scale'}
+deepfeat_stratified_s0 fold 3: acc 92.22  (30s)
+   best {'svc__C': 40, 'svc__gamma': 'scale'}
+deepfeat_stratified_s0 fold 4: acc 91.59  (30s)
+{"mean": 0.9296088754597202, "sd": 0.013208359908481512, "seconds": 239}
